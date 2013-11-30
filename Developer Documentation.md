@@ -1,6 +1,3 @@
-Developer Documentation
-=======================
-
 This is the index of documentation intended for BBCT developers. Documentation for end users can be found at [[User Documentation]].
 
 * [[Developer FAQ]]
