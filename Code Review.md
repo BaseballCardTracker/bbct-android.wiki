@@ -1,5 +1,4 @@
-Code Review
-===========
+**This page is out of date. Needs to be updated with instructions on reviewing code with GitHub pull requests.**
 
 This page describes the code review process after a patch has been submitted and the responsibilities of the Reviewer(s) and the Submitter.
 
