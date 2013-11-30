@@ -1,6 +1,4 @@
-Submitting Changes
-==================
-
+**This page is out of date. Needs to be updated with instructions for using GitHub to make a submission.**
 
 To submit changes to BBCT, you first need to clone the git repository. You can find instructions at [Getting Started]. When you have cloned the repository, be sure to pull the `devel` branch and create a new branch for your own work. Make small, cohesive commits for the changes you want to submit. (See [Git Commit Message Guidelines].) When you are ready to submit your changes, you need to make a patch and submit it to the mailing list. (The following instructions use `$BBCT_HOME` to refer to the base directory where you cloned the git repository.)
 
