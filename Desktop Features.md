@@ -1,6 +1,3 @@
-BBCT for Desktop
-================
-
 ######v0.5.3######
 
 - Added combobox for baseball player positions
