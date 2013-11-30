@@ -1,6 +1,3 @@
-Getting Started
-===============
-
 This document is for developers who want to contribute to BBCT. You must follow these steps to obtain the source code from the git repository and import all of the Eclipse projects into an Eclipse workspace.
 
 1. [Create a GitHub account][2] or [sign in to an exisiting one][1].
@@ -13,7 +10,7 @@ This document is for developers who want to contribute to BBCT. You must follow 
 
 5. Import Eclipse projects.
 
-7. Download and install any [Required Tools]. Optionally, download and install any [Suggested Tools].
+7. Download and install any [[Required Tools]]. Optionally, download and install any [[Suggested Tools]].
 
 8. Create a new branch for your own work.
 
