@@ -1,6 +1,3 @@
-Project Directory Structure
-===========================
-
 Directory structure of code in the Git repository for BBCT:
 
 * swing        - Swing version of BBCT is here
