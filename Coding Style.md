@@ -1,6 +1,3 @@
-Coding Style
-============
-
 Contributors are required to follow the coding conventions suggested by Sun/Oracle. Any emphasis and exceptions will be listed here. In general, use the existing code as an example to maintain consistent formatting. If you have any questions, please ask on the [mailing list]().
 
 **Whitespace:**
