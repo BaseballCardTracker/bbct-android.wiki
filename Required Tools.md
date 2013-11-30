@@ -1,8 +1,4 @@
-Required Tools
-==============
-
 **Desktop Edition:**
-
 
 The desktop edition of BBCT depends on [HSQLDB][1]. The required jar file is included in the git repo. You can download the entire project, including documentation, [here][3].
 
