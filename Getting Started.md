@@ -6,8 +6,9 @@ This sections explains the prerequisites and procedures required to start workin
 * Repository from http://git-scm.com/ (recommended).
 * JDK7 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 * Eclipse to compile the code from http://www.eclipse.org/downloads/
+
 ## To create a local code repository
-Ensure that you have the git repository installed on your local system.
+* Ensure that you have the git repository installed on your local system.
 * Open Git Gui.
 * Click Click Clone Existing Repository.
 * Obtain the source repository URL:
