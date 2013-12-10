@@ -1,29 +1,21 @@
-This document is for developers who want to contribute to BBCT. You must follow these steps to obtain the source code from the git repository and import all of the Eclipse projects into an Eclipse workspace.
+# Getting Started
+## Overview
+This sections explains the prerequisites and procedures required to start working on the BBCT code.
+## Prerequisites
+* You must download and install the following applications to access and compile the BBCT code:
+* Repository from http://git-scm.com/ (recommended).
+* JDK7 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+* Eclipse to compile the code from http://www.eclipse.org/downloads/
+## To create a local code repository
+Ensure that you have the git repository installed on your local system.
+* Open Git Gui.
+* Click Click Clone Existing Repository.
+* Obtain the source repository URL:
+* Log into your git hub account.
 
-1. [Create a GitHub account][2] or [sign in to an exisiting one][1].
+* In HTTPS clone URL, copy the URL.
+* In Source Location, in Git Gui, paste the source repository URL.
 
-2. Go to [the BBCT repo on GitHub][3] and fork it.
-
-3. Clone your personal BBCT repo locally.
-
-4. Checkout the `devel` branch. (You may need to pull it first.)
-
-5. Import Eclipse projects.
-
-7. Download and install any [[Required Tools]]. Optionally, download and install any [[Suggested Tools]].
-
-8. Create a new branch for your own work.
-
-9. As you work on a ticket, commit your changes in small, coherent increments.
-
-10. When you finish, push your feature branch to your personal GitHub repo.
-
-11. Issue a pull request on [the BBCT repo page][3].
-
-To Do: Flesh out the details for each step.
-
-To Do: Steps 6 and 7 don't really fit the flow of the rest of the instructions.
-
-[1]:https://github.com/login
-[2]:https://github.com/
-[3]:https://github.com/BaseballCardTracker/bbct
+* In Target Location, in Git Gui, define the location of your local repository.
+* Note: Ensure that the local repository folder does not already exist.
+* Click Clone to download the BBCT code to the local repository.
