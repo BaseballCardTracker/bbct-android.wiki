@@ -4,18 +4,18 @@
 This sections explains the prerequisites and procedures required to start working on the BBCT code.
 
 ## Prerequisites
-* You must download and install the following applications to access and compile the BBCT code:
-* Repository from http://git-scm.com/ (recommended).
-* JDK7 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
-* Eclipse to compile the code from http://www.eclipse.org/downloads/
+1. You must download and install the following applications to access and compile the BBCT code:
+2. Repository from http://git-scm.com/ (recommended).
+3. JDK7 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+4. Eclipse to compile the code from http://www.eclipse.org/downloads/
 
 ## To create a local code repository
 * Ensure that you have the git repository installed on your local system. See Prerequisites.
 * Open Git Gui.
 * Click Click Clone Existing Repository.
 * Obtain the source repository URL:
-1. Log into your git hub account.
-2. In HTTPS clone URL, copy the URL.
+    1. Log into your git hub account.
+    2. In HTTPS clone URL, copy the URL.
 * In Source Location, in Git Gui, paste the source repository URL.
 * In Target Location, in Git Gui, define the location of your local repository.
 **Note**: Ensure that the local repository folder does not already exist.
