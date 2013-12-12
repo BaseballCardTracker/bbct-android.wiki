@@ -14,9 +14,9 @@ This sections explains the prerequisites and procedures required to start workin
 * Open Git Gui.
 * Click Click Clone Existing Repository.
 * Obtain the source repository URL:
- ** Log into your git hub account.
- ** In HTTPS clone URL, copy the URL.
+1. Log into your git hub account.
+2. In HTTPS clone URL, copy the URL.
 * In Source Location, in Git Gui, paste the source repository URL.
 * In Target Location, in Git Gui, define the location of your local repository.
-  ** Note: Ensure that the local repository folder does not already exist.
+**Note**: Ensure that the local repository folder does not already exist.
 * Click Clone to download the BBCT code to the local repository.
