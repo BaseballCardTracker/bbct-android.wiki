@@ -1,6 +1,6 @@
 ## Introduction to Baseball Card Tracker
 
-*Baseball Card Tracker* (BBCT) is an application that allows you to create a database of various types of baseball players. 
+*Baseball Card Tracker* (BBCT) is an application that allows you to create a database of various types of baseball players and track the card value for each baseball player.
 
 With BBCT, you can:
 
