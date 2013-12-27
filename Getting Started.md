@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Overview
 This sections explains the prerequisites and procedures required to start working on the BBCT code.
 
