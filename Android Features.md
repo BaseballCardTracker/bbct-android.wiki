@@ -1,6 +1,15 @@
 Lite Edition
 ------------
 
+######v0.5.6######
+- Fixes
+  * Focus moves correctly between all text fields when pressing Enter or Next on the keyboard
+  * On-screen keyboard will disappear when pressing Enter or Next with focus on the Team field
+  * When choosing a Filter Option, you no longer need to click the OK button
+  * The Details screen will now scroll on smaller screens
+- New Features
+  * User can now permantently delete cards from the database
+
 ######v0.5.5.1######
 - Fix bug where v0.5.5 crashes when you click on a card after upgrading from a previous version
 
