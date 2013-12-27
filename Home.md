@@ -5,14 +5,14 @@ This wiki is a work-in-progress. As the project demands more documentation, upda
 **[[Developer Documentation]]:**
 
 * [[Developer FAQ]]
-* [[Contributing]]
 * [[Getting Started]]
-* [[Branches]]
-* [[Project Directory Structure]]
-* [[Coding Style]]
+* [[Contributing]]
 * [[Submissions]]
-* [[Git Commit Message Guidelines]]
 * [[Code Review]]
+* [[Git Commit Message Guidelines]]
+* [[Coding Style]]
+* [[Project Directory Structure]]
+* [[Branches]]
 
 **[[User Documentation]]:**
 
