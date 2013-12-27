@@ -4,12 +4,10 @@
 
 With BBCT, you can:
 
-<ul>
-<li>Add details of baseball players</li>
-<li>Search for baseball players based on pre-defined search criteria</li>
-<li>Modify details of baseball players</li>
-<li>Delete player details from the database</li>
-</ul>
+* Add details of baseball players</li>
+* Search for baseball players based on pre-defined search criteria</li>
+* Modify details of baseball players</li>
+* Delete player details from the database</li>
 
 ## Adding Cards
 ### Overview
