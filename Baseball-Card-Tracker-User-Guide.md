@@ -29,28 +29,56 @@ With BBCT, you can:
     * **Player Position**, choose the position from which the player plays the game.</li>
 4. Click **Add Card** to save the card details.
 
-## Searching cards
+## Searching and managing cards
 ### Overview
 
 _**Find Cards**_ allows you to search for cards based on pre-defined criteria. You can then edit the required card details or delete the card.
 
-### To search cards by year
+### To search and manage the cards by year
 1. In the main menu, click **Find Cards**.
 2. Click **Find Cards By Year** button.
 3. In **Card Year**, type the year for which which you want to view the cards.
+4. Click the **Find** button.
     The card details of the first card that matches the year appears.
-4. Edit the required card details.
+5. Edit the required card details.
     You can edit only the **Card Value** and **Card Count**.
-5. Click **Done** to save the changes.
+6. Click **Done** to save the changes.
 
 **Note:** You can navigate to the next card that matches the year by clicking **Previous** or **Next** buttons. You can also select the **Delete this card** option or click the **Delete** button to delete the card details from the database.
 
-### To search cards by number
-### To search cards by year and number
-### To search cards by player name
+### To search and manage the cards by number
+1. In the main menu, click **Find Cards**.
+2. Click **Find Cards By Number** button.
+3. In **Card Number**, type the unique card number for which which you want to view the cards.
+4. Click the **Find** button.
+    The card details of the first card that matches the year appears.
+5. Edit the required card details.
+    You can edit only the **Card Value** and **Card Count**.
+6. Click **Done** to save the changes.
 
-## Managing cards
-### Overview
-### To edit a card
-### To delete a card
+**Note:** You can select the **Delete this card** option or click the **Delete** button to delete the card details from the database.
 
+### To search and manage the cards by year and number
+1. In the main menu, click **Find Cards**.
+2. Click **Find Cards By Year and Number** button.
+3. In **Card Year**, type the year for which which you want to view the cards.
+4. In **Card Number**, type the unique card number for which which you want to view the cards.
+5. Click the **Find** button.
+    The card details of the first card that matches the year appears.
+6. Edit the required card details.
+    You can edit only the **Card Value** and **Card Count**.
+6. Click **Done** to save the changes.
+
+**Note:** You can select the **Delete this card** option or click the **Delete** button to delete the card details from the database.
+
+### To search and manage the cards by player name
+1. In the main menu, click **Find Cards**.
+2. Click **Find Cards By Player Name** button.
+3. In **Player Name**, type the year for which which you want to view the cards.
+4. Click the **Find** button.
+    The card details of the first card that matches the player name appears.
+5. Edit the required card details.
+    You can edit only the **Card Value** and **Card Count**.
+6. Click **Done** to save the changes.
+
+**Note:** You can navigate to the next card that matches the year by clicking **Previous** or **Next** buttons. You can also select the **Delete this card** option or click the **Delete** button to delete the card details from the database.
