@@ -19,14 +19,14 @@ With BBCT, you can:
 1. In the main menu, click *Add Cards*.
 **Add Cards** details entry page opens.
 2. In **Card Details**, define the values for the following:
-    * **Card Brand**, the name of the company that publishes the card.</li>
-    * **Card Year**, the year when the card was published</li>
-    * **Card Number**, the unique number assigned to the card.</li>
-    * **Card Value**, the value assigned to the card. You must enter a valid dollar value and prefix the $ sign.</li>
-    * **Card Count**, the number of cards created with the same details.</li>
+    * **Card Brand**, the name of the company that publishes the card.
+    * **Card Year**, the year when the card was published
+    * **Card Number**, the unique number assigned to the card.
+    * **Card Value**, the value assigned to the card. You must enter a valid dollar value and prefix the $ sign.
+    * **Card Count**, the number of cards created with the same details.
 3. In **Player Details**, define the values for the following:
-    * **Player Name**, the name of the player associated with the card that you define.</li>
-    * **Player Position**, choose the position from which the player plays the game.</li>
+    * **Player Name**, the name of the player associated with the card that you define.
+    * **Player Position**, choose the position from which the player plays the game.
 4. Click **Add Card** to save the card details.
 
 ## Searching and managing cards
