@@ -16,7 +16,7 @@ This wiki is a work-in-progress. As the project demands more documentation, upda
 
 **[[User Documentation]]:**
 
-* [[User Guide]]
+* [[Baseball Card Tracker User Guide]]
 * [[User FAQ]]
 * [[Desktop Features]]
 * [[Android Features]]
