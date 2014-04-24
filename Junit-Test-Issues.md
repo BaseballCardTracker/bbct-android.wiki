@@ -1,6 +1,7 @@
 This page is to document those tests which do not pass consistently.   
 
-1. **testAddCards **- It fails at times with the assertion failure   
+1. **testAddCards** - Fails at times with the assertion failure
+```   
 BaseballCardDetailsAddCardsTest.testAddCard
 AVD_for_Nexus_S_by_Google [emulator-5554]
 bbct.android.common.activity.test.BaseballCardDetailsAddCardsTest
@@ -15,5 +16,4 @@ at android.test.AndroidTestRunner.runTest(AndroidTestRunner.java:190)
 at android.test.AndroidTestRunner.runTest(AndroidTestRunner.java:175)
 at android.test.InstrumentationTestRunner.onStart(InstrumentationTestRunner.java:555)
 at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:1584)
-
-
+```
