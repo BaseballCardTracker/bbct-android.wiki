@@ -9,7 +9,20 @@ You must download and install the following applications to access and compile t
 4. [Eclipse][3]
 5. [Android SDK][4]
 
+[1]:http://git-scm.com/
+[2]:http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+[3]:http://www.eclipse.org/downloads/
+[4]:http://developer.android.com/sdk/index.html?hl=sk
+
 ## First steps
+After installing the [Prerequisites](#prerequisites),
+
+1. [Create a GitHub account.][5]
+2. [Fork][6] the [BBCT repository][7].
+
+[5]:http://github.com
+[6]:https://help.github.com/articles/fork-a-repo
+[7]:https://github.com/BaseballCardTracker/bbct
 
 ## To create a local code repository
 * Ensure that you have the git installed on your local system. See Prerequisites.
@@ -36,8 +49,3 @@ You must download and install the following applications to access and compile t
 * In the left navigation pane, in *Package Explorer*, select the **bbct** project.
 * Click the run button from the toolbar or click **Run** > **Run** from the menu.
 After successful compilation of the code you can view the **Baseball Card Tracker** application.
-
-[1]:http://git-scm.com/
-[2]:http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
-[3]:http://www.eclipse.org/downloads/
-[4]:http://developer.android.com/sdk/index.html?hl=sk
