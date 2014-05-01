@@ -40,7 +40,7 @@ After installing the [Prerequisites](#prerequisites),
 2. Start Eclipse.
 3. Open **File** > **Import**
 4. In **General**, select **Existing Projects into Workspace** and click **Next**.
-5. In **Select root directory**, browse and select the folder on your local system where you checked out the BBCT repository.
+5. In **Select root directory**, browse and select the folder on your local system where you [cloned out the BBCT repository](#clone-your-github-repo-to-a-local-repository).
 6. Click **Finish**.
 
 ## To compile the source code using Eclipse
