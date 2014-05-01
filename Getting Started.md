@@ -51,5 +51,3 @@ After following the instructions to [import the source code into Eclipse](#impor
 2. In the left navigation pane, in *Package Explorer*, select the **bbct** project.
 3. Click the run button from the toolbar or click **Run** > **Run** from the menu.
 After successful compilation of the code you can view the **Baseball Card Tracker** application.
-
-### Android
