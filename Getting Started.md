@@ -44,8 +44,12 @@ After installing the [Prerequisites](#prerequisites),
 6. Click **Finish**.
 
 ## To compile the source code using Eclipse
-* Ensure that you have imported the BBCT project as described in the procedure: _To import the source code using Eclipse_
-* Start Eclipse.
-* In the left navigation pane, in *Package Explorer*, select the **bbct** project.
-* Click the run button from the toolbar or click **Run** > **Run** from the menu.
+After following the instructions to [import the source code into Eclipse](#import-the-source-code-into-eclipse).
+
+# Desktop
+1. Start Eclipse.
+2. In the left navigation pane, in *Package Explorer*, select the **bbct** project.
+3. Click the run button from the toolbar or click **Run** > **Run** from the menu.
 After successful compilation of the code you can view the **Baseball Card Tracker** application.
+
+# Android
