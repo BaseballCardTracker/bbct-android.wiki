@@ -2,10 +2,14 @@
 This sections explains the prerequisites and procedures required to start working on the BBCT code.
 
 ## Prerequisites
-1. You must download and install the following applications to access and compile the BBCT code:
-2. Git from http://git-scm.com/ (recommended).
-3. JDK7 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
-4. Eclipse to compile the code from http://www.eclipse.org/downloads/
+You must download and install the following applications to access and compile the BBCT code:
+
+2. [Git][1]
+3. [Java 7 JDK][2]
+4. [Eclipse][3]
+5. [Android SDK][4]
+
+## First steps
 
 ## To create a local code repository
 * Ensure that you have the git installed on your local system. See Prerequisites.
@@ -32,3 +36,8 @@ This sections explains the prerequisites and procedures required to start workin
 * In the left navigation pane, in *Package Explorer*, select the **bbct** project.
 * Click the run button from the toolbar or click **Run** > **Run** from the menu.
 After successful compilation of the code you can view the **Baseball Card Tracker** application.
+
+[1]:http://git-scm.com/
+[2]:http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+[3]:http://www.eclipse.org/downloads/
+[4]:http://developer.android.com/sdk/index.html?hl=sk
