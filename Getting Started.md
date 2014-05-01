@@ -24,24 +24,24 @@ After installing the [Prerequisites](#prerequisites),
 [6]:https://help.github.com/articles/fork-a-repo
 [7]:https://github.com/BaseballCardTracker/bbct
 
-## To create a local code repository
-* Ensure that you have the git installed on your local system. See Prerequisites.
-* Open Git Gui.
-* Click Click Clone Existing Repository.
-* Obtain the source repository URL:
-    1. Log into your git hub account.
-    2. In HTTPS clone URL, copy the URL.
-* In Source Location, in Git Gui, paste the source repository URL.
-* In Target Location, in Git Gui, define the location of your local repository. **Note**: Ensure that the local repository folder does not already exist.
-* Click Clone to download the BBCT code to the local repository.
+## Clone your GitHub repo to a local repository
+1. Ensure that you have the git installed on your local system. See [Prerequisites](#prerequisites).
+2. Open Git Gui.
+3. Click Click Clone Existing Repository.
+4. Obtain the source repository URL:
+    a. Log into your git hub account.
+    b. In HTTPS clone URL, copy the URL.
+5. In Source Location, in Git Gui, paste the source repository URL.
+6. In Target Location, in Git Gui, define the location of your local repository. **Note**: Ensure that the local repository folder does not already exist.
+7. Click Clone to download the BBCT code to the local repository.
 
-## To import the source code using Eclipse
-* Ensure that you have Eclipse and Java installed on your local system.  See Prerequisites.
-* Start Eclipse.
-* Open **File** > **Import**
-* In **General**, select **Existing Projects into Workspace** and click **Next**.
-* In **Select root directory**, browse and select the folder on your local system where you checked out the BBCT repository.
-* Click **Finish**.
+## Import the source code into Eclipse
+1. Ensure that you have Eclipse and Java installed on your local system.  See [Prerequisites](#prerequisites).
+2. Start Eclipse.
+3. Open **File** > **Import**
+4. In **General**, select **Existing Projects into Workspace** and click **Next**.
+5. In **Select root directory**, browse and select the folder on your local system where you checked out the BBCT repository.
+6. Click **Finish**.
 
 ## To compile the source code using Eclipse
 * Ensure that you have imported the BBCT project as described in the procedure: _To import the source code using Eclipse_
