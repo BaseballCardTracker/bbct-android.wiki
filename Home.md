@@ -7,7 +7,6 @@ This wiki is a work-in-progress. As the project demands more documentation, upda
 * [[Developer FAQ]]
 * [[Getting Started]]
 * [[Contributing]]
-* [[Submissions]]
 * [[Code Review]]
 * [[Git Commit Message Guidelines]]
 * [[Coding Style]]
