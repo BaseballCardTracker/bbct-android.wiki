@@ -10,3 +10,5 @@ junit.framework.AssertionFailedError: Missing card: BaseballCard{autographed=tru
     ```
 junit.framework.AssertionFailedError: View with id: '2131230760' is not found!
 ```
+
+3. **testNextButtonOnClick** always fails on the emulator
