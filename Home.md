@@ -15,8 +15,8 @@ This wiki is a work-in-progress. As the project demands more documentation, upda
 
 **[[User Documentation]]:**
 
+* [[Installing and Running BBCT]]
 * [[User Guide]]
 * [[User FAQ]]
 * [[Desktop Features]]
 * [[Android Features]]
-* [[Installing and Running BBCT]]
