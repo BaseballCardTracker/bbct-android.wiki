@@ -3,20 +3,4 @@ Welcome to the BBCT Wiki! This is a brand new project that allows users to track
 This wiki is a work-in-progress. As the project demands more documentation, updates will be posted in an appropriate page. Help in keeping this up-to-date will certainly be appreciated.
 
 **[[Developer Documentation]]:**
-
-* [[Developer FAQ]]
-* [[Getting Started]]
-* [[Contributing]]
-* [[Code Review]]
-* [[Git Commit Message Guidelines]]
-* [[Coding Style]]
-* [[Project Directory Structure]]
-* [[Branches]]
-
 **[[User Documentation]]:**
-
-* [[Installing and Running BBCT]]
-* [[User Guide]]
-* [[User FAQ]]
-* [[Desktop Features]]
-* [[Android Features]]
