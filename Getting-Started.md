@@ -1,5 +1,5 @@
 ## Overview
-This sections explains the prerequisites and procedures required to start working on the BBCT code.
+This sections explains the prerequisites and procedures required to start working on the BBCT code. If you encounter any problems with any of the steps below, please email us at bbct-list@lists.sourceforge.net.
 
 ## Prerequisites
 You must download and install the following applications to access and compile the BBCT code:
@@ -41,12 +41,20 @@ After installing the [Prerequisites](#prerequisites),
 5. In the Welcome wizard, click Next several times until you reach the License Agreement.
 6. Click on the Accept radio button and then click the Finish button.
 7. Wait for the SDK download to finish.
+8. Click Finish
 
 ## Import the source code into Android Studio
 1. Ensure that you have installed the Java SDK and Android Studio on your local system.  See [Prerequisites](#prerequisites).
 2. Ensure that you have installed the Android SDK. See [Install Android SDK with Android Studio](#install-android-sdk-with-android-studio).
-3. Open **File** > **Import**
-4. In **General**, select **Existing Projects into Workspace** and click **Next**.
-5. In **Select root directory**, browse and select the folder on your local system where you [cloned out the BBCT repository](#clone-your-github-repo-to-a-local-repository).
-6. Click **Finish**.
-
+3. Start Android Studio.
+4. In the Android Studio Setup Wizard, click "Check out project from Version Control" and select GitHub from the drop down list.
+5. Enter your username and password which you created in [First Steps](#first-steps) and click on Login.
+6. In the Setup Master Password dialgo, enter a master password if you wish Android Studio to store your GitHub password. This will allow Android Studio to log into GitHub automatically when you push or pull changes. **Note that this step is optional. You can leave the master password blank if you do not want to use this feature.**
+7. In the Clone Repository dialog, first select your clone of the BBCT repository. The URL should look something like `https://github.com/${username}/bbct.git`.
+8. Now choose a Parent Directory where your local repository will be stored. It may be necessary for you to use a file system management tool, such as Windows Explorer to create this directory. **Note that a folder named `bbct` will be created inside the parent directory which you select. You do not need to create the `bbct` folder manually as Android Studio will do this for you.**
+9. Click Clone.
+10. In the Checkout From Version Control dialog box, click No.
+11. In the Android Studio Setup Wizard, click Open an existing Android Studio project.
+12. In the Open File or Project dialog box, navigate to the parent directory which you created earlier and expand the `bbct` subfolder.
+13. Select the `gradle` subfolder and click OK.
+14. Close the Tip of the Day.
