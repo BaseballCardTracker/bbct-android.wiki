@@ -33,9 +33,18 @@ After installing the [Prerequisites](#prerequisites),
 6. In Target Location, in Git Gui, define the location of your local repository. **Note**: Ensure that the local repository folder does not already exist.
 7. Click Clone to download the BBCT code to the local repository.
 
-## Import the source code into Android Studio
+## Install Android SDK with Android Studio
 1. Ensure that you have installed the Java SDK and Android Studio on your local system.  See [Prerequisites](#prerequisites).
 2. Start Android Studio.
+3. On the first dialog box "Complete Installation", click OK.
+4. Wait for the Android Studio splash screen.
+5. In the Welcome wizard, click Next several times until you reach the License Agreement.
+6. Click on the Accept radio button and then click the Finish button.
+7. Wait for the SDK download to finish.
+
+## Import the source code into Android Studio
+1. Ensure that you have installed the Java SDK and Android Studio on your local system.  See [Prerequisites](#prerequisites).
+2. Ensure that you have installed the Android SDK. See [Install Android SDK with Android Studio](#install-android-sdk-with-android-studio).
 3. Open **File** > **Import**
 4. In **General**, select **Existing Projects into Workspace** and click **Next**.
 5. In **Select root directory**, browse and select the folder on your local system where you [cloned out the BBCT repository](#clone-your-github-repo-to-a-local-repository).
