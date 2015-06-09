@@ -5,14 +5,12 @@ This sections explains the prerequisites and procedures required to start workin
 You must download and install the following applications to access and compile the BBCT code:
 
 2. [Git][1]
-3. [Java 7 JDK][2]
-4. [Eclipse][3]
-5. [Android SDK][4]
+3. [Java JDK][2] version 7 or later
+4. [Android Studio][3]
 
 [1]:http://git-scm.com/
 [2]:http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
-[3]:http://www.eclipse.org/downloads/
-[4]:http://developer.android.com/sdk/index.html?hl=sk
+[3]:https://developer.android.com/sdk/index.html
 
 ## First steps
 After installing the [Prerequisites](#prerequisites),
@@ -35,19 +33,11 @@ After installing the [Prerequisites](#prerequisites),
 6. In Target Location, in Git Gui, define the location of your local repository. **Note**: Ensure that the local repository folder does not already exist.
 7. Click Clone to download the BBCT code to the local repository.
 
-## Import the source code into Eclipse
-1. Ensure that you have Eclipse and Java installed on your local system.  See [Prerequisites](#prerequisites).
-2. Start Eclipse.
+## Import the source code into Android Studio
+1. Ensure that you have installed the Java SDK and Android Studio on your local system.  See [Prerequisites](#prerequisites).
+2. Start Android Studio.
 3. Open **File** > **Import**
 4. In **General**, select **Existing Projects into Workspace** and click **Next**.
 5. In **Select root directory**, browse and select the folder on your local system where you [cloned out the BBCT repository](#clone-your-github-repo-to-a-local-repository).
 6. Click **Finish**.
 
-## To compile the source code using Eclipse
-After following the instructions to [import the source code into Eclipse](#import-the-source-code-into-eclipse).
-
-### Desktop
-1. Start Eclipse.
-2. In the left navigation pane, in *Package Explorer*, select the **bbct** project.
-3. Click the run button from the toolbar or click **Run** > **Run** from the menu.
-After successful compilation of the code you can view the **Baseball Card Tracker** application.
