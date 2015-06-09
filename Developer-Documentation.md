@@ -6,5 +6,5 @@ This is the index of documentation intended for BBCT developers. Documentation f
 * [[Branches]]
 * [[Project Directory Structure]]
 * [[Coding Style]]
-* [[Git Commit Message Guidelines]]
+* [[Commit Guidelines]]
 * [[Code Review]]
