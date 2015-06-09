@@ -57,4 +57,10 @@ After installing the [Prerequisites](#prerequisites),
 11. In the Android Studio Setup Wizard, click Open an existing Android Studio project.
 12. In the Open File or Project dialog box, navigate to the parent directory which you created earlier and expand the `bbct` subfolder.
 13. Select the `gradle` subfolder and click OK.
-14. Close the Tip of the Day.
+14. There may be an error balloon which says "Unregistered VCS root detected" at the top right of the Android Studio window. If so, click on "Add root".
+15. Close the Tip of the Day.
+16. At the bottom of the Android Studio window the Message tool window may be showing several error messages. Click on "Open Project SDK Configuration".
+17. In the Project Structure settings dialog, click the `New...` button and select JDK from the drop down menu.
+18. Navigate to your JDK installation and click OK in the file system dialog and again in the Project Structure dialog.
+19. **Instructions to check out devel/android branch.**
+20. In the main menu, go to Tools > Android > Sync Project with Gradle Files or click the Sync Project with Gradle Files button on the toolbar.
