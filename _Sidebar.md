@@ -9,6 +9,7 @@
     * [[Coding Style]]
     * [[Commit Guidelines]]
     * [[Code Review]]
+    * [[JUnit Test Issues]]
 
 * User Documentation
     * [[Installing and Running BBCT]]
