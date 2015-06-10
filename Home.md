@@ -2,6 +2,4 @@ Welcome to the BBCT Wiki! This is a brand new project that allows users to track
 
 This wiki is a work-in-progress. As the project demands more documentation, updates will be posted in an appropriate page. Help in keeping this up-to-date will certainly be appreciated.
 
-**[[Developer Documentation]]**
-
-**[[User Documentation]]**
+You can navigate the wiki with the Table of Contents on the right.
