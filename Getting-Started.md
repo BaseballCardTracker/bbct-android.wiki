@@ -62,5 +62,5 @@ After installing the [Prerequisites](#prerequisites),
 16. At the bottom of the Android Studio window the Message tool window may be showing several error messages. Click on "Open Project SDK Configuration".
 17. In the Project Structure settings dialog, click the `New...` button and select JDK from the drop down menu.
 18. Navigate to your JDK installation and click OK in the file system dialog and again in the Project Structure dialog.
-19. **Instructions to check out devel/android branch.**
+19. In the lower, right-hand corner of the Android Studio window, you should see "Git:master". Click here then type "devel/android" and press enter.
 20. In the main menu, go to Tools > Android > Sync Project with Gradle Files or click the Sync Project with Gradle Files button on the toolbar.
