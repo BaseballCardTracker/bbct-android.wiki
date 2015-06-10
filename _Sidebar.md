@@ -6,8 +6,8 @@
     * [[Contributing]]
     * [[Branches]]
     * [[Project Directory Structure]]
-    * [[Coding Style]]
     * [[Commit Guidelines]]
+    * [[Coding Style]]
     * [[Code Review]]
     * [[JUnit Test Issues]]
 
