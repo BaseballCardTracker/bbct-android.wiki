@@ -4,4 +4,10 @@
 
 3. A single change should appear in a single commit. This means that the same textual change should not appear in multiple commits in the repository.
 
+**Supplemental Material:**
+* [Git branching and tagging best practices][2] on Programmers Stack Exchange
+* [A successful Git branching model][3] by Vincent Driessen
+
 [1]:http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+[2]:http://programmers.stackexchange.com/questions/165725/git-branching-and-tagging-best-practices
+[3]:http://nvie.com/posts/a-successful-git-branching-model/
