@@ -9,6 +9,7 @@
     * [[Commit Guidelines]]
     * [[Coding Style]]
     * [[Code Review]]
+    * [[Testing]]
     * [[JUnit Test Issues]]
 
 * User Documentation
