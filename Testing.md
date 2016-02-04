@@ -10,6 +10,8 @@ http://developer.android.com/intl/es/tools/testing-support-library/index.html
 
 http://developer.android.com/training/testing/ui-testing/espresso-testing.html
 
+http://qathread.blogspot.com/2015/05/espresso-uiautomator-perfect-tandem.html
+
 **UI Automator:**
 
 http://developer.android.com/training/testing/ui-testing/uiautomator-testing.html
