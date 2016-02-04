@@ -1,4 +1,4 @@
-The following libraries should be used for all new tests:
+The following libraries should be used for new tests. Please choose the tools which are most appropriate for the exact features you are testing.
 
 **Testing Support Library:**
 
