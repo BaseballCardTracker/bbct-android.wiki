@@ -3,6 +3,7 @@
 * Developer Documentation
     * [[Getting Started]]
     * [[Developer FAQ]]
+    * [[Workflow Guidelines]]
     * [[Contributing]]
     * [[Branches]]
     * [[Project Directory Structure]]
