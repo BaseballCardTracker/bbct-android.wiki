@@ -1,16 +1,16 @@
 #Table of Contents
 
 * Developer Documentation
-    * [[Getting Started]]
     * [[Developer FAQ]]
-    * [[Workflow Guidelines]]
     * [[Contributing]]
+        * [[Getting Started]]
+        * [[Workflow Guidelines]]
+        * [[Commit Guidelines]]
+        * [[Coding Style]]
+        * [[Code Review]]
+        * [[Testing]]
     * [[Branches]]
     * [[Project Directory Structure]]
-    * [[Commit Guidelines]]
-    * [[Coding Style]]
-    * [[Code Review]]
-    * [[Testing]]
     * [[JUnit Test Issues]]
 
 * User Documentation
