@@ -4,6 +4,7 @@
     * [[Developer FAQ]]
     * [[Contributing]]
         * [[Getting Started]]
+        * [[Keeping Local Repo Up to Date]]
         * [[Workflow Guidelines]]
         * [[Commit Guidelines]]
         * [[Coding Style]]
