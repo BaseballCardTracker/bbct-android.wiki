@@ -8,7 +8,6 @@
         * [[Workflow Guidelines]]
         * [[Commit Guidelines]]
         * [[Coding Style]]
-        * [[Code Review]]
         * [[Testing]]
     * [[Branches]]
     * [[Project Directory Structure]]
