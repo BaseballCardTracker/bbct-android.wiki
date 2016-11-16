@@ -8,7 +8,13 @@ Now whenever anyone commits to a branch on the main repo you can update your loc
     $ git pull bbct devel/android
     $ git push origin devel/android
 
-You can also merge the changes into your own work
+Next, you should rebase your current work on top of the new `devel/android` branch:
 
     $ git checkout mybranch
-    $ git merge devel/android
+    $ git rebase devel/android
+
+During the rebase, you may encounter conflicts. You should make the necessary corrections, add the files to the index, then continue the rebase:
+
+    # After resolving conflicts
+    $ git add .
+    $ git rebase --continue
